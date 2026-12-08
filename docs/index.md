@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://gialde.github.io/devops-docs/`.
+
+Проверка битой ссылки: [несуществующая страница](missing-page.md).
