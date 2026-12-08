@@ -3,17 +3,17 @@ name: Publish documentation
 on:
   push:
     branches: [main]
-      paths:
-        - "docs/**"
-        - "mkdocs.yml"
-        - "requirements-dev.txt"
-        - ".github/workflows/pages.yml"
+    paths:
+      - "docs/**"
+      - "mkdocs.yml"
+      - "requirements-dev.txt"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
-# ИНЦИДЕНТ 2: прав для публикации пока недостаточно (нет id-token: write).
 permissions:
   contents: read
   pages: write
+  id-token: write
 
 concurrency:
   group: pages
